@@ -1,0 +1,26 @@
+[book]
+title = "Rust 网络编程：从入门到精通"
+authors = ["netbook"]
+description = "一本面向零基础读者的 Rust 网络编程教程，从网络基础讲起，逐步深入二进制协议设计与高性能生产级服务开发。"
+language = "zh-CN"
+src = "src"
+
+[output.html]
+default-theme = "rust"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/zhenbodou/netbook"
+edit-url-template = ""
+site-url = "/netbook/"
+no-section-label = false
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.playground]
+editable = false
+copyable = true
+
+[output.html.search]
+enable = true
+limit-results = 30
